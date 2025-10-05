@@ -15,6 +15,9 @@ namespace FiguresProject
             double area = Math.PI * Math.Pow(r, 2);
             Console.WriteLine($"Площадь круга: {area:F2}");
 
+            double volume = (4.0 / 3.0) * Math.PI * Math.Pow(r, 3);
+            Console.WriteLine($"Объем шара: {volume:F2}");
+
         }
     }
 }
