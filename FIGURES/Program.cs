@@ -26,6 +26,9 @@ namespace FiguresProject
 
             double perimeter = 2 * (a + b);
             Console.WriteLine($"Периметр прямоугольника: {perimeter:F2}");
+
+            double arear = a * b;
+            Console.WriteLine($"Площадь прямоугольника: {arear:F2}");
         }
     }
 }
