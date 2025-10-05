@@ -18,6 +18,14 @@ namespace FiguresProject
             double volume = (4.0 / 3.0) * Math.PI * Math.Pow(r, 3);
             Console.WriteLine($"Объем шара: {volume:F2}");
 
+            Console.Write("Введите длину прямоугольника: ");
+            double a = double.Parse(Console.ReadLine());
+
+            Console.Write("Введите ширину прямоугольника: ");
+            double b = double.Parse(Console.ReadLine());
+
+            double perimeter = 2 * (a + b);
+            Console.WriteLine($"Периметр прямоугольника: {perimeter:F2}");
         }
     }
 }
