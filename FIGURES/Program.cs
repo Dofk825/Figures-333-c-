@@ -11,6 +11,10 @@ namespace FiguresProject
 
             double circumference = 2 * Math.PI * r;
             Console.WriteLine($"Длина окружности: {circumference:F2}");
+
+            double area = Math.PI * Math.Pow(r, 2);
+            Console.WriteLine($"Площадь круга: {area:F2}");
+
         }
     }
 }
